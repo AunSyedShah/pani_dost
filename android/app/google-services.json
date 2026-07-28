@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "921529566703",
+    "project_id": "paanidost-water-tank",
+    "storage_bucket": "paanidost-water-tank.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921529566703:android:f3307a714f979e3718a21a",
+        "android_client_info": {
+          "package_name": "com.example.paanidost"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHHnlZ-SkcYgV3LPwzN3lm4A13q-lP0NU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
